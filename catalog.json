@@ -1,0 +1,19 @@
+[
+  {
+    "pkg": "com.marinoyt.reproductor",
+    "name": "Reproductor MARINO",
+    "version": "1.2",
+    "code": 3,
+    "size": 58055,
+    "apk": "https:\/\/github.com\/zoff5888-design\/marino-store-datos\/releases\/download\/com.marinoyt.reproductor-3\/app-3.apk",
+    "icon": "https:\/\/github.com\/zoff5888-design\/marino-store-datos\/releases\/download\/com.marinoyt.reproductor-3\/icon-1798234723773.png",
+    "shots": [
+      "https:\/\/github.com\/zoff5888-design\/marino-store-datos\/releases\/download\/com.marinoyt.reproductor-3\/shot-1798234724576-0.jpg",
+      "https:\/\/github.com\/zoff5888-design\/marino-store-datos\/releases\/download\/com.marinoyt.reproductor-3\/shot-1798234727292-1.jpg",
+      "https:\/\/github.com\/zoff5888-design\/marino-store-datos\/releases\/download\/com.marinoyt.reproductor-3\/shot-1798234728907-2.jpg",
+      "https:\/\/github.com\/zoff5888-design\/marino-store-datos\/releases\/download\/com.marinoyt.reproductor-3\/shot-1798234730171-3.jpg"
+    ],
+    "desc": "Disfruta de tus canciones favoritas sin interrupciones con este reproductor de música completamente libre de anuncios. Diseñado para ofrecer una experiencia limpia, rápida y fluida, te permite escuchar tus archivos locales o listas de reproducción de principio a fin sin cortes publicitarios ni ventanas emergentes molestas.",
+    "changes": "Versión beta 1.2"
+  }
+]
